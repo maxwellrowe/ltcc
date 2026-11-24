@@ -27,7 +27,7 @@
                 <xsl:if test="$image != ''">
                     <img class="card-img-top ltcc-card__image" src="{$image}" alt="" loading="lazy" decoding="async"/>
                 </xsl:if>
-                <div class="card-body d-flex flex-column {if ($linked and $image != '') then 'align-items-center text-center' else 'align-items-start'} gap-3 p-{$padding}">
+                <div class="card-body d-flex flex-column {if ($linked and $image != '') then 'align-items-center text-center' else 'align-items-start'} {if ($linked) then 'gap-2' else 'gap-3'} p-{$padding}">
                     <xsl:if test="not($linked) and $icon != ''">
                         <span class="ltcc-card__icon {$size} mb-0 {$icon-color} fa-sharp fa-regular {$icon}" aria-hidden="true"><xsl:text> </xsl:text></span>
                     </xsl:if>

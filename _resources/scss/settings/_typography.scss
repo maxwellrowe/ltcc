@@ -4,6 +4,9 @@ $headings-font-family: $font-family-sans-serif;
 $headings-font-weight: 700;
 $display-font-weight: 700;
 
+// Accessible inline code on the theme's white and pale content backgrounds.
+$code-color: $blue-800;
+
 // Body text retains Bootstrap's normal (400) weight.
 // $font-size-base: 1rem;
 // $line-height-base: 1.5;

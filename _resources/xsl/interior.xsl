@@ -106,7 +106,7 @@ Last Updated: 1/2016
             <div>
                 <xsl:attribute name="class" select="if ($interior-has-sidebar) then 'row gy-4 flex-column-reverse flex-lg-row' else ''"/>
                 <div>
-                    <xsl:attribute name="class" select="concat('main-content interior-content', if ($interior-has-sidebar) then ' col-12 col-lg-9 pb-5' else if ($interior-layout = 'one') then ' interior-reading-width mx-auto' else '')"/>
+                    <xsl:attribute name="class" select="concat('main-content interior-content', if ($interior-has-sidebar) then ' col-12 col-lg-9 pb-5 pe-lg-4' else if ($interior-layout = 'one') then ' interior-reading-width mx-auto' else '')"/>
                     <xsl:if test="not($interior-has-top-media) and normalize-space(ou:pcf-param('heading'))">
                         <h1 class="page-title"><xsl:value-of select="ou:pcf-param('heading')"/></h1>
                     </xsl:if>
@@ -140,7 +140,7 @@ Last Updated: 1/2016
                     <xsl:apply-templates select="ouc:div[@label='main-content']"/>
                 </div>
                 <xsl:if test="$interior-has-sidebar">
-                    <div class="col-12 col-lg-3 pb-lg-5" data-sidebar-desktop-slot="">
+                    <div class="col-12 col-lg-3 pb-lg-5 ps-lg-4" data-sidebar-desktop-slot="">
                         <xsl:call-template name="side-navigation"/>
                     </div>
                 </xsl:if>

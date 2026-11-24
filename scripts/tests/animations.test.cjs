@@ -36,9 +36,9 @@ test('Education moves slowly while Elevated stays still and the mountain fades',
   const run = setup([], { educationTitles: [title] });
   run.observed.get(title)();
   assert.equal(run.calls[0].el, word);
-  assert.equal(run.calls[0].timing.duration, 1.26);
+  assert.equal(run.calls[0].timing.duration, 1.5);
   assert.equal(run.calls[1].el, mark);
-  assert.equal(run.calls[1].timing.delay, .63);
+  assert.equal(run.calls[1].timing.delay, .75);
   assert.ok(!run.calls.some(call => call.el === elevated));
   run.window.LTCC.animations.init();
   assert.equal(run.observed.size, 1);

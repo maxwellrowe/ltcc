@@ -119,8 +119,8 @@ function init(root = document) {
         const start = offset();
         try {
           animations = [
-            animate(word, { y: [start, 0] }, { duration: 1.26, ease: [.16, 1, .3, 1] }),
-            animate(mark, { opacity: [0, 1] }, { duration: .63, delay: .63, ease: 'easeOut' })
+            animate(word, { y: [start, 0] }, { duration: 1.5, ease: [.16, 1, .3, 1] }),
+            animate(mark, { opacity: [0, 1] }, { duration: .75, delay: .75, ease: 'easeOut' })
           ];
           Promise.all(animations).then(finish, finish);
         } catch (error) { finish(); }

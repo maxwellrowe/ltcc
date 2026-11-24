@@ -48,7 +48,7 @@
           </xsl:for-each></ul>
         </xsl:if>
       </div></div></div>
-      <xsl:if test="$video-mode or count($images/img) gt 1"><button class="btn btn-circle media-playback-toggle" type="button" data-home-hero-playback="" aria-label="Pause background media" aria-pressed="false" hidden="hidden"><span class="fa-sharp fa-regular fa-pause" aria-hidden="true"><xsl:text> </xsl:text></span></button></xsl:if>
+      <xsl:if test="$video-mode or count($images/img) gt 1"><button class="btn btn-circle media-playback-toggle" type="button" data-home-hero-playback="" aria-label="Pause background media" aria-pressed="false" hidden="hidden"><span class="fa-solid fa-pause" aria-hidden="true"><xsl:text> </xsl:text></span></button></xsl:if>
       <xsl:if test="$show-alert">
         <aside class="hero-alert rounded-4 shadow p-3 p-lg-4" aria-labelledby="{$id}-alert-title">
           <span class="d-block fs-6 fw-bold mb-0" id="{$id}-alert-title"><xsl:value-of select="if ($alert-title != '') then $alert-title else 'LTCC information'"/></span>

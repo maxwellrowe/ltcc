@@ -6,7 +6,7 @@
   --#{$prefix}accordion-border-width: 1.5px;
   --#{$prefix}accordion-border-radius: 0;
   --#{$prefix}accordion-inner-border-radius: 0;
-  --#{$prefix}accordion-btn-padding-x: 0;
+  --#{$prefix}accordion-btn-padding-x: .5rem;
   --#{$prefix}accordion-btn-padding-y: 1rem;
   --#{$prefix}accordion-btn-color: #{$gray-900};
   --#{$prefix}accordion-btn-bg: transparent;
@@ -23,8 +23,19 @@
     font-weight: $font-weight-semibold;
     line-height: normal;
     gap: 1rem;
+    @include transition($accordion-transition, padding-left .2s ease-in-out, padding-right .2s ease-in-out);
 
-    &:not(.collapsed) { box-shadow: none; }
+    &:not(.collapsed) {
+      padding-inline: 0;
+      box-shadow: none;
+    }
+    &:hover,
+    &:focus-visible {
+      background-color: var(--#{$prefix}gray-100);
+      color: var(--#{$prefix}primary);
+
+      &::after { color: var(--#{$prefix}secondary); }
+    }
     &:focus-visible { outline: 2px solid $blue-700; outline-offset: 2px; }
     &::after {
       content: '\f107';
@@ -32,6 +43,7 @@
       font-size: 1.25rem;
       line-height: 1;
       text-align: center;
+      @include transition($accordion-icon-transition, color .2s ease-in-out);
     }
   }
   .accordion-body {
