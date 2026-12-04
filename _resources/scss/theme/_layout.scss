@@ -1,5 +1,10 @@
 // Site header, footer, navigation, and page layout rules.
 
+.primary-header {
+  .home-logo { width: 270px; max-width: 270px; height: auto; }
+  .home-logo-mobile { width: 65px; max-width: 65px; height: auto; }
+}
+
 // Keep the mobile collapse below the header, outside the logo/control flex row.
 @include media-breakpoint-down(lg) {
   .site-header .primary-navigation {

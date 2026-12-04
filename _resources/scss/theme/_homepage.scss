@@ -4,8 +4,6 @@
   .home-section { padding-block: 3rem; }
   .home-section-title { color: $blue-800; font-size: clamp(2rem, 3vw, 2.625rem); font-weight: 600; }
   .home-display { font-size: clamp(2.5rem, 4.2vw, 3.75rem); line-height: 1.1; }
-  .home-logo { width: 16.8rem; height: auto; }
-  .home-logo-mobile { width: 3.25rem; height: auto; }
   .home-global-alert { color: $blue-900; background: tint-color($blue-400, 50%); }
   .home-hero { background: $blue-950; isolation: isolate; }
   .hero-media, .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }

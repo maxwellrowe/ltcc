@@ -81,8 +81,8 @@ Last Updated: Oct 2026
                         <div class="d-flex align-items-center align-items-lg-stretch justify-content-start gap-4">
                             <!-- Logo -->
                             <a href="{$logo-link}" class="my-3 my-lg-4 d-inline-block align-self-center">
-                                <img src="{$logo-img}" alt="{$logo-description}" class="d-none d-lg-block"/>
-                                <img src="{$logo-img-mobile}" alt="{$logo-description}" class="d-block d-lg-none"/>
+                                <img src="{$logo-img}" alt="{$logo-description}" class="home-logo d-none d-lg-block"/>
+                                <img src="{$logo-img-mobile}" alt="{$logo-description}" class="home-logo-mobile d-block d-lg-none"/>
                             </a>
 
                             <!-- Main Navigation -->
